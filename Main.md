@@ -1,3 +1,4 @@
-Welcome to the Merrick_Developer_Site wiki!
-
-`test`
+```luau
+local var = 2
+```
+[text](url)
