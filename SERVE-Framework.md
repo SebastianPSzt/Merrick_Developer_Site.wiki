@@ -22,3 +22,5 @@ SERVE is compromised of the following services:
 SERVE also aims to enforce a strict software architecture and design principles that minimize "spaghetti code" and enable projects to be as scalable as possible.
 __WIP__
 
+SERVE also contains a style guide, which keeps code consistent throughout the project.
+
