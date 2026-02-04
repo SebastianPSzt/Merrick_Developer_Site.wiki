@@ -9,27 +9,29 @@ RemoteService wraps single RemoteEvent(RE) and RemoteFunction(RF) instances and 
       * RemoteFunction
 
 
-## Contents
-### Variables
-| Variables |# 
+## Summary
+| Variables |
 | ----- |
 | DEBUG |
 | connections |
 | bindings |
 | setup |
 
-### Functions
 | Functions |
 | ----- |
-| WaitUntilSetup() |
-| ClientInit() |
-| ServerInit() |
-| SendRemoteEventToAllClients(eventName, eventData) |
-| SendRemoteEventToClient(player, eventName, eventData) |
-| SendRemoteEventToServer(eventName, eventData) |
-| BindToRemoteEvent(eventName) |
-| UnbindFromRemoteEvent(eventName) |
-| InvokeServer() |
-| BindToRemoteFunction() |
-| UnbindFromRemoteFunction() |
-| Destructor() |
+| WaitUntilSetup() : () |
+| ClientInit() : () |
+| ServerInit() : () |
+| SendRemoteEventToAllClients(eventName : string, eventData : any) : () |
+| SendRemoteEventToClient(player : string, eventName : string, eventData : any) : () |
+| SendRemoteEventToServer(eventName : string, eventData : any) : () |
+| BindToRemoteEvent(eventName : string) : RBXScriptSignal |
+| UnbindFromRemoteEvent(eventName : string) : () |
+| InvokeServer(funcName : string, funcData : any) : any |
+| BindToRemoteFunction(funcName : string) : RemoteFunction |
+| UnbindFromRemoteFunction(funcName : string) : () |
+| Destructor() : () |
+
+## Variables
+
+## Functions
