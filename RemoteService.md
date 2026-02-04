@@ -11,12 +11,16 @@ RemoteService wraps single RemoteEvent(RE) and RemoteFunction(RF) instances and 
 
 ## Contents
 ### Variables
+| Variables |# 
+| ----- |
 | DEBUG |
 | connections |
 | bindings |
 | setup |
 
 ### Functions
+| Functions |
+| ----- |
 | WaitUntilSetup() |
 | ClientInit() |
 | ServerInit() |
