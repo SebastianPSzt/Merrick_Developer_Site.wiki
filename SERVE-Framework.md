@@ -14,7 +14,7 @@ SERVE is compromised of the following services:
 * [MathService](main)
 * [MouseService](main)
 * [ProximityService](main)
-* [RemoteService](main)
+* [RemoteService](RemoteService)
 * [SoundService](main) _WIP_
 * [TeamService](main)
 * [UIService](main) _WIP_
